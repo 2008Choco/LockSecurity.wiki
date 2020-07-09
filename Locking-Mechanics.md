@@ -24,5 +24,11 @@ To unlock a block, one must be sneaking and right click on the block they wish t
 
 Upon being unlocked, all players may once again access and destroy the block as it were before it had been locked. The block may be locked once again by any user with an Unsmithed Key in hand (such that they meet the conditions listed in [Locking a Block](#Locking-a-Block).
 
+# Nicknaming a Block
+Block coordinates can be quite obnoxious on a key and are seemingly arbitrary from a user-experience standpoint. It's difficult to recognize. As such, LockSecurity allows players to nickname their locked blocks using a named name tag. Right clicking a locked block with a name tag in hand will change the block's nickname. These nicknames are then displayed on any keys the player may have (after running `/refreshkeys` on existing keys, or on any newly created keys)
+
+![Nicknaming a Block](https://i.imgur.com/2wQuPYm.png)
+![Nicknamed Key](https://i.imgur.com/6yRzg3P.png)
+
 # Way Too Many Keys?
 Do you notice a lot of keys piling up in your inventory? Having more than a few locked blocks can be quite inconvenient if players want to lock all of their chests. Luckily, LockSecurity provides players with a way to merge multiple keys into one using dynamic, shapeless recipes. See [Keys and Flags](https://github.com/2008Choco/LockSecurity/wiki/Keys-and-Flags) for more information on merging, duplicating and resetting keys.
