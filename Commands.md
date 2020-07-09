@@ -1,6 +1,6 @@
 LockSecurity provides a variety of commands to accomplish numerous tasks for both players and administrators. Every command (with the exception of the base `/locksecurity` command) have permissions tied to them which you may revoke from players. Those without these permissions will not be aware of their existence on their client and they will not be able to tab complete them.
 
-For more information on permission nodes, please refer to the [Permissions wiki](https://github.com/2008Choco/LockSecurity/wiki/Permissions).
+For more information on permission nodes, please refer to the [Permissions wiki](https://github.com/2008Choco/LockSecurity/wiki/Permission_Nodes).
 
 # /locksecurity
 **Aliases:** `/ls`  
