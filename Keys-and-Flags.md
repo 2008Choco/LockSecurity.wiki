@@ -29,4 +29,6 @@ LockSecurity supports the following flags:
 
 All of the above flags may be placed on a key and given to a user. As of LockSecurity 3.0.0, there is no way to apply these flags to newly generated keys and may only be applied to those modified with the `/editkey` command, but future releases will have these flags all be configurable.
 
+![Key Flags](https://i.imgur.com/9a9FkFM.png)
+
 **NOTE:** Permission nodes (namely for prevent duplication, merging and resetting) are not prioritized. If a player has permission to duplicate a key but has the prevent duplication key, they will not be allowed to duplicate the key. Additionally, if the player _does not_ have permission to duplicate a key but the key _does not_ prevent duplication, the player will not be allowed to duplicate the key.
