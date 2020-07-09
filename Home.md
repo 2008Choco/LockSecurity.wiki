@@ -8,3 +8,8 @@ LockSecurity is a Spigot server mod that allows players and server owners to loc
 - [Commands](https://github.com/2008Choco/LockSecurity/wiki/Commands)
 - [Permission Nodes](https://github.com/2008Choco/LockSecurity/wiki/Permission-Nodes)
 - [Configuration](https://github.com/2008Choco/LockSecurity/wiki/Configuration)
+
+# Developer Resources
+The LockSecurity API is freely available to all developers without having to purchase the plugin on SpigotMC.
+- [Depending on the LockSecurity API](https://github.com/2008Choco/LockSecurity#depending-on-the-locksecurity-api)
+- [Javadocs](https://choco.wtf/javadocs/locksecurity)
