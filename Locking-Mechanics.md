@@ -9,7 +9,7 @@ As you can see, LockSecurity also adds the recipes for Unsmithed Keys to the pla
 
 # Locking a Block
 To lock a block, one must be holding an Unsmithed Key and right click on the block they wish to lock. The block will successfully lock under the following conditions:
-- The player has permission to do so (See [Permissions](https://github.com/2008Choco/LockSecurity/wiki/Permissions))
+- The player has permission to do so (See [Permission Nodes wiki](https://github.com/2008Choco/LockSecurity/wiki/Permission-Nodes))
 - The block is not protected by another protection plugin (i.e. WorldGuard, GriefPrevention, etc.)
 - The block is not already locked by another player
 
@@ -25,4 +25,4 @@ To unlock a block, one must be sneaking and right click on the block they wish t
 Upon being unlocked, all players may once again access and destroy the block as it were before it had been locked. The block may be locked once again by any user with an Unsmithed Key in hand (such that they meet the conditions listed in [Locking a Block](#Locking_a_Block).
 
 # Way Too Many Keys?
-Do you notice a lot of keys piling up in your inventory? Having more than a few locked blocks can be quite inconvenient if players want to lock all of their chests. Luckily, LockSecurity provides players with a way to merge multiple keys into one using dynamic, shapeless recipes. See [Keys and Flags](https://github.com/2008Choco/LockSecurity/wiki/Keys_and_Flags) for more information on merging, duplicating and resetting keys.
+Do you notice a lot of keys piling up in your inventory? Having more than a few locked blocks can be quite inconvenient if players want to lock all of their chests. Luckily, LockSecurity provides players with a way to merge multiple keys into one using dynamic, shapeless recipes. See [Keys and Flags](https://github.com/2008Choco/LockSecurity/wiki/Keys-and-Flags) for more information on merging, duplicating and resetting keys.
