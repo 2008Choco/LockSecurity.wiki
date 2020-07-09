@@ -1,0 +1,7 @@
+- [How to use LockSecurity](https://github.com/2008Choco/LockSecurity/wiki/How-to-use-LockSecurity)
+  - [Locking Mechanics](https://github.com/2008Choco/LockSecurity/wiki/Locking-Mechanics)
+  - [Keys and Flags](https://github.com/2008Choco/LockSecurity/wiki/Keys-and-Flags)
+  - [Administrative Abilities](https://github.com/2008Choco/LockSecurity/wiki/Administrative-Abilities)
+- [Commands](https://github.com/2008Choco/LockSecurity/wiki/Commands)
+- [Permission Nodes](https://github.com/2008Choco/LockSecurity/wiki/Permission-Nodes)
+- [Configuration](https://github.com/2008Choco/LockSecurity/wiki/Configuration)
