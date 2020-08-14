@@ -57,3 +57,9 @@ For information on lock notifications, see the [Administrative Abilities wiki](h
 - `/refreshkeys` - Refresh all keys in the player's inventory. This will remove from keys any blocks that no longer exist and convert them to unsmithed keys if no locked blocks remain. Will also update the key if flags have been added to it but the lore has not yet updated.
 
 This command is available by default to all players
+
+# /unlock  
+**Syntax:** `/unlock <x> <y> <z> [world]`  
+**Permission:** `locksecurity.block.unlock`
+**Arguments:**  
+- `/unlock <x> <y> <z> [world]` - Unlock a block at a specific coordinate in the given world. This is a remote, command-based alternative to unlocking with a smithed key in-world.
