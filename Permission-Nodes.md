@@ -76,7 +76,13 @@ LockSecurity provides administrators with a plethora of permission nodes to fine
 
 ## locksecurity.block.unlock
 **Description:** Allow a player to unlock a block using a smithed key  
-**Default:** true
+**Default:** true  
+**Children:**
+- locksecurity.block.unlock.other  
+
+## locksecurity.block.unlock.other
+**Description:** Allow a player to unlock a block unowned by themselves remotely using the `/unlock` command  
+**Default:** op  
 
 ## locksecurity.block.nickname
 **Description:** Allow a player to nickname a locked block using a nametag  
