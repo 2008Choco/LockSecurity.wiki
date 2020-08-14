@@ -80,7 +80,7 @@ LockSecurity provides administrators with a plethora of permission nodes to fine
 **Children:**
 - locksecurity.block.unlock.other  
 
-## locksecurity.block.unlock.other
+### locksecurity.block.unlock.other
 **Description:** Allow a player to unlock a block unowned by themselves remotely using the `/unlock` command  
 **Default:** op  
 
