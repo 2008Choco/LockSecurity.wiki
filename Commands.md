@@ -63,3 +63,5 @@ This command is available by default to all players
 **Permission:** `locksecurity.block.unlock`
 **Arguments:**  
 - `/unlock <x> <y> <z> [world]` - Unlock a block at a specific coordinate in the given world. This is a remote, command-based alternative to unlocking with a smithed key in-world.
+
+This command is available by default to all players
